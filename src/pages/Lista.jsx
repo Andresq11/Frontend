@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { piecesApi, authApi } from '../services/api'
+import { piecesApi, authApi } from '../services/api' //
 
 function Lista() {
   const [projects, setProjects] = useState([])
