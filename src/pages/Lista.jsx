@@ -120,7 +120,7 @@ function Lista() {
           {allPieces.length === 0 ? (
             <p style={{ color: '#b0aa9f', fontSize: '0.85rem', fontWeight: 300, textAlign: 'center', padding: '3rem' }}>No hay piezas registradas.</p>
           ) : (
-            <div style={{ border: '1px solid #e8e3dc', borderRadius: '3px', overflow: 'auto' }}>
+            <div style={{ border: '1px solid #e8e3dc', borderRadius: '3px', overflowX: 'auto', overflowY: 'auto', maxHeight: '600px' }}>
               <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem' }}>
                 <thead>
                   <tr style={{ background: '#eae6df' }}>
